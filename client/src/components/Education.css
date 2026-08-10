@@ -1,0 +1,43 @@
+.education {
+  background-color: #f8fafc;
+}
+
+.education-card {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 30px;
+
+  padding: 30px;
+
+  background-color: white;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.education-year {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.education-card h3 {
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.education-card h4 {
+  color: #4b5563;
+  margin-bottom: 15px;
+}
+
+.education-card p {
+  color: #6b7280;
+  line-height: 1.7;
+}
+
+@media (max-width: 800px) {
+  .education-card {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
